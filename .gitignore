@@ -1,0 +1,24 @@
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+
+# Python cache and test reports
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Experiments
+/experiments*.py
+
+# Generated audio
+/audios/
+*.mp3
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
